@@ -1,5 +1,1 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kntanveer/kntanveer/gitascii/profiles/default/dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kntanveer/kntanveer/gitascii/profiles/default/light.svg">
-  <img alt="GitAscii Profile" src="https://raw.githubusercontent.com/kntanveer/kntanveer/gitascii/profiles/default/dark.svg" width="100%">
-</picture>
+![](https://pixel-profile.vercel.app/api/github-stats?username=KnTanveer&theme=journey&dithering=true&hide=avatar&screen_effect=true)
